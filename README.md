@@ -1,6 +1,6 @@
 # Traffic Monitoring System
 
-![Demo](demo.gif)
+![Demo](demo_small.gif)
 
 A combined real-time traffic monitoring pipeline for lane analysis, perspective correction, and traffic-object detection.
 
