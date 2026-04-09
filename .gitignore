@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pt
+test_videos/
+.DS_Store
